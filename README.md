@@ -2,7 +2,7 @@
 
 Systems Analyst at a Microsoft partner. Most of my work is Azure backup and disaster recovery, Azure Policy, monitoring and patching. I also automate the checks I'd otherwise do by hand.
 
-[LinkedIn](https://www.linkedin.com/in/raerucker/) · Email: `ruckerrae@gmail.com` · [Resume](https://drive.google.com/file/d/1bEpmB6ZcP0LhFx0GISZg7OY1lBAlKqeq/view?usp=sharing)
+[LinkedIn](https://www.linkedin.com/in/raerucker/) · Email: `ruckerrae@gmail.com` · [Resume](https://drive.google.com/file/d/1wIsrEEz2DpDtINmuqP2pdbVwDIxHtdxW/view?usp=sharing)
 
 ---
 
