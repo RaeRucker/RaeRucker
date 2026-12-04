@@ -1,8 +1,8 @@
 # Rae Rucker
 
-Systems Analyst working in Azure. Most of my day is backup and disaster recovery, monitoring, patching and automation.
+Systems Analyst at a Microsoft partner. Most of my work is Azure backup and disaster recovery, Azure Policy, monitoring and patching. I also automate the checks I'd otherwise do by hand.
 
-[LinkedIn](https://www.linkedin.com/in/rae-rucker-929048273) · Email: `ruckerrae@gmail.com` · [Resume](https://drive.google.com/file/d/1bEpmB6ZcP0LhFx0GISZg7OY1lBAlKqeq/view?usp=sharing)
+[LinkedIn](https://www.linkedin.com/in/raerucker/) · Email: `ruckerrae@gmail.com` · [Resume](https://drive.google.com/file/d/1bEpmB6ZcP0LhFx0GISZg7OY1lBAlKqeq/view?usp=sharing)
 
 ---
 
@@ -22,13 +22,13 @@ Systems Analyst working in Azure. Most of my day is backup and disaster recovery
 
 ## Work highlights
 
-- Manage Azure across multiple tenants through GDAP and B2B access
-- Set up immutable Recovery Services vaults and tiered backup policies for an audit
-- Built a Logic App that emails a daily Azure Backup health report
-- Run Azure Site Recovery test failovers and write the DR runbook and test report for leadership
-- Audited VMs for series retirements and price changes and recommended upgrades for each one
-- Got an AKS environment onboarded to LogicMonitor in under a business day
-- Cut Azure spend by about 17% through storage cleanup and lifecycle rules, and cut alert-driven work by about 25%
+- Handle Azure escalations for 18+ client tenants through GDAP and B2B access
+- Rebuilt a client's Azure backup to match its written backup policy: tiered policies, immutable geo-redundant vaults and Azure Policy that auto-enrolls tagged VMs
+- Built a Logic App backup report that replaced 7+ hours of manual review a day and became the template for 10+ clients
+- Run Azure Site Recovery test failovers and monthly HYCU restore tests, and write the DR runbooks and reports
+- Audited client VMs for Azure series retirements and recommended an upgrade for each one
+- Onboarded a production AKS cluster to LogicMonitor, cut its API calls and wrote the runbook
+- Lowered client Azure spend by about 10% on average and built Turbo360 cost dashboards for every client we manage
 
 ---
 
@@ -36,16 +36,14 @@ Systems Analyst working in Azure. Most of my day is backup and disaster recovery
 
 | Area | Tools |
 |---|---|
-| Cloud | Microsoft Azure |
-| Infrastructure as code | Bicep |
-| Scripting | PowerShell, Python, Bash |
-| Containers | Kubernetes, AKS, Helm |
-| Identity and security | Entra ID, Azure RBAC, Azure Policy, Key Vault, Conditional Access |
-| Monitoring | Azure Monitor, Log Analytics and KQL, LogicMonitor |
-| Backup and DR | Azure Backup, Azure Site Recovery, SQL Server failover clustering |
-| DevOps | Git, GitHub Actions, Pester, pytest |
-| Systems | Windows Server, Active Directory, VMware, DNS, networking |
+| Cloud | Microsoft Azure, Azure Update Manager, Azure Arc |
+| Scripting and automation | PowerShell, Logic Apps, ARM templates, Bicep (portfolio projects) |
+| Identity and security | Entra ID, Conditional Access, Azure RBAC, managed identities, GDAP, Azure Policy, Defender for Endpoint |
+| Monitoring | Azure Monitor, Log Analytics and KQL, Resource Graph, LogicMonitor |
+| Backup and DR | Azure Backup, Azure Site Recovery, HYCU, MABS |
+| Systems | Windows Server, Active Directory, DNS, SQL Server, Nutanix, Hyper-V, Exchange |
+| DevOps | Git, GitHub Actions, Pester |
 
 ---
 
-AZ-104 Azure Administrator · CompTIA Security+ · Microsoft Fundamentals certs · Active Secret clearance · Army National Guard combat veteran
+AZ-104 Azure Administrator · CompTIA Security+ · Microsoft Fundamentals certifications · Active Secret clearance · Army National Guard Staff Sergeant, deployed 2024
